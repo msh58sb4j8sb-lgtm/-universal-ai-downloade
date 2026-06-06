@@ -1,0 +1,5 @@
+pyTelegramBotAPI==4.21.0
+yt-dlp>=2024.10.7
+google-generativeai>=0.7.2
+pypdf>=4.3.0
+docx2txt>=0.8
